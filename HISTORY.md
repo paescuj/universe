@@ -1,5 +1,9 @@
 # List of all my starred GitHub repositories
 
+* [pithings/unkernel](https://github.com/pithings/unkernel)
+* [berry-audio/berryaudio](https://github.com/berry-audio/berryaudio)
+* [xyflow/xyflow](https://github.com/xyflow/xyflow)
+* [DioxusLabs/blitz](https://github.com/DioxusLabs/blitz)
 * [kunkka19xx/look](https://github.com/kunkka19xx/look)
 * [nikitabobko/AeroSpace](https://github.com/nikitabobko/AeroSpace)
 * [ironfox-oss/IronFox](https://github.com/ironfox-oss/IronFox)
@@ -1915,7 +1919,7 @@
 * [civicrm/civicrm-core](https://github.com/civicrm/civicrm-core)
 * [joewalnes/websocketd](https://github.com/joewalnes/websocketd)
 * [github/hotkey](https://github.com/github/hotkey)
-* [joelparkerhenderson/queueing-theory](https://github.com/joelparkerhenderson/queueing-theory)
+* [queue-theory/queue-theory](https://github.com/queue-theory/queue-theory)
 * [trimstray/the-practical-linux-hardening-guide](https://github.com/trimstray/the-practical-linux-hardening-guide)
 * [tmux/tmux](https://github.com/tmux/tmux)
 * [ForrestKnight/open-source-cs](https://github.com/ForrestKnight/open-source-cs)
